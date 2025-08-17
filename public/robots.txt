@@ -1,0 +1,10 @@
+# Allow all crawlers to access everything
+User-agent: *
+Allow: /
+
+# Optional: Block specific paths (if needed)
+# Disallow: /private/
+# Disallow: /api/
+
+# Optional: Point to sitemap
+Sitemap: https://yourdomain.com/sitemap.xml
